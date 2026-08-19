@@ -8,3 +8,6 @@
 /var/
 /vendor/
 ###< symfony/framework-bundle ###
+
+# Personal interview notes
+/MY_SYMFONY_NOTES.md
